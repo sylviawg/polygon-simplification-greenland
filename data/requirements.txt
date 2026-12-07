@@ -1,8 +1,0 @@
-geopandas
-shapely
-topojson
-pandas
-numpy
-matplotlib
-folium
-jupyter
