@@ -45,16 +45,44 @@ Using projected coordinates allows the triangle-area calculations to be performe
 polygon-simplification-greenland/
 │
 ├── data/
-│   └── README.md
+│   ├── README.md
+│   └── example_melville_bay.geojson
 │
 ├── notebooks/
-│   └── polygon_simplification.ipynb
+│   ├── polygon_simplification.ipynb
+│   └── polygon_simplification_w_outputs.ipynb
 │
 ├── outputs/
+│   ├── interactive_maps/
+│   │   ├── README.md
+│   │   ├── original_polygon.html
+│   │   ├── original_vs_simplified_AddedRemoved_polygon.html
+│   │   ├── original_vs_simplified_factor32_polygon.html
+│   │   └── original_vs_simplified_polygon.html
+│   │
+│   ├── simplified_polygons/
+│   │   ├── README.md
+│   │   ├── simplified_polygon_factor0.gpkg
+│   │   ├── simplified_polygon_factor4.gpkg
+│   │   ├── simplified_polygon_factor8.gpkg
+│   │   ├── simplified_polygon_factor16.gpkg
+│   │   ├── simplified_polygon_factor32.gpkg
+│   │   ├── simplified_polygon_factor64.gpkg
+│   │   ├── simplified_polygon_factor128.gpkg
+│   │   ├── simplified_polygon_factor256.gpkg
+│   │   ├── simplified_polygon_factor512.gpkg
+│   │   ├── simplified_polygon_factor1024.gpkg
+│   │   └── simplified_polygon_factor2048.gpkg
+│   │
+│   ├── statistics/
+│   │   ├── README.md
+│   │   └── simplification_results.csv
+│   │
 │   └── README.md
 │
 ├── requirements.txt
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
